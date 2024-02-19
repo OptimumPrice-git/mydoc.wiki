@@ -1,1 +1,0 @@
-# OptimumPrice.ru code
